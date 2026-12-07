@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/vishalkumar-2006/Leetcode_solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vishalkumar-2006/Leetcode_solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Greedy
 |  |
@@ -22,4 +23,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/vishalkumar-2006/Leetcode_solutions/tree/master/0242-valid-anagram) |
+## Array
+|  |
+| ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/vishalkumar-2006/Leetcode_solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 <!---LeetCode Topics End-->
