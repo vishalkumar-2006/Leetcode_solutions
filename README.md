@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/vishalkumar-2006/Leetcode_solutions/tree/master/0242-valid-anagram) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vishalkumar-2006/Leetcode_solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Dynamic Programming
 |  |
@@ -13,4 +14,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vishalkumar-2006/Leetcode_solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+## Hash Table
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/vishalkumar-2006/Leetcode_solutions/tree/master/0242-valid-anagram) |
+## Sorting
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/vishalkumar-2006/Leetcode_solutions/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
