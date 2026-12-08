@@ -27,4 +27,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/vishalkumar-2006/Leetcode_solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [2256-minimum-average-difference](https://github.com/vishalkumar-2006/Leetcode_solutions/tree/master/2256-minimum-average-difference) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/vishalkumar-2006/Leetcode_solutions/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
