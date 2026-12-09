@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0242-valid-anagram](https://github.com/vishalkumar-2006/Leetcode_solutions/tree/master/0242-valid-anagram) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vishalkumar-2006/Leetcode_solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2301-match-substring-after-replacement](https://github.com/vishalkumar-2006/Leetcode_solutions/tree/master/2301-match-substring-after-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/vishalkumar-2006/Leetcode_solutions/tree/master/0242-valid-anagram) |
+| [2301-match-substring-after-replacement](https://github.com/vishalkumar-2006/Leetcode_solutions/tree/master/2301-match-substring-after-replacement) |
 ## Sorting
 |  |
 | ------- |
@@ -28,8 +30,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/vishalkumar-2006/Leetcode_solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [2256-minimum-average-difference](https://github.com/vishalkumar-2006/Leetcode_solutions/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/vishalkumar-2006/Leetcode_solutions/tree/master/2301-match-substring-after-replacement) |
 ## Prefix Sum
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/vishalkumar-2006/Leetcode_solutions/tree/master/2256-minimum-average-difference) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/vishalkumar-2006/Leetcode_solutions/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
